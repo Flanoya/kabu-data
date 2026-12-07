@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T12:00:19+00:00",
+  "generated_at": "2026-12-07T12:19:35+00:00",
   "attribution": "出典：金融庁 EDINET（公共データ利用規約 第1.0版 PDL1.0）を加工して作成",
   "note": "開示書類の数値をそのまま整理したもので、銘柄の評価や推奨ではありません。",
-  "count": 3775,
+  "count": 3773,
   "stocks": [
     {
       "sec_code": "1301",
@@ -22027,32 +22027,6 @@
       }
     },
     {
-      "sec_code": "3544",
-      "name": "サツドラホールディングス株式会社",
-      "edinet_code": "E32381",
-      "industry": "小売業",
-      "fiscal_period_end": "2026-05-15",
-      "basis": "consolidated",
-      "revenue": 100571000000.0,
-      "revenue_prior": 100174000000.0,
-      "revenue_label": "売上高",
-      "net_income": 434000000.0,
-      "net_income_prior": 767000000.0,
-      "dividend_per_share": 0.0,
-      "employees": 1099,
-      "revenue_scale": "1,000億〜1兆円",
-      "revenue_increased": true,
-      "profit_increased": false,
-      "has_dividend": false,
-      "doc_id": "S100YUHC",
-      "submitted_at": "2026-08-06 14:00",
-      "source_elements": {
-        "revenue": "jpcrp_cor:NetSalesSummaryOfBusinessResults",
-        "net_income": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
-        "dividend": "jpcrp_cor:DividendPaidPerShareSummaryOfBusinessResults (記載「－」→無配)"
-      }
-    },
-    {
       "sec_code": "3547",
       "name": "株式会社串カツ田中ホールディングス",
       "edinet_code": "E32592",
@@ -31046,32 +31020,6 @@
         "revenue": "jpcrp_cor:NetSalesSummaryOfBusinessResults",
         "net_income": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
         "dividend": "jpcrp_cor:DividendPaidPerShareSummaryOfBusinessResults"
-      }
-    },
-    {
-      "sec_code": "4178",
-      "name": "株式会社Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ",
-      "edinet_code": "E36366",
-      "industry": "情報・通信業",
-      "fiscal_period_end": "2025-12-31",
-      "basis": "consolidated",
-      "revenue": 4458053000.0,
-      "revenue_prior": 5169035000.0,
-      "revenue_label": "売上高",
-      "net_income": 23971000.0,
-      "net_income_prior": 137018000.0,
-      "dividend_per_share": 0.0,
-      "employees": 212,
-      "revenue_scale": "100億円未満",
-      "revenue_increased": false,
-      "profit_increased": false,
-      "has_dividend": false,
-      "doc_id": "S100XS7T",
-      "submitted_at": "2026-03-24 16:24",
-      "source_elements": {
-        "revenue": "jpcrp_cor:NetSalesSummaryOfBusinessResults",
-        "net_income": "jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
-        "dividend": "jpcrp_cor:DividendPaidPerShareSummaryOfBusinessResults (記載「－」→無配)"
       }
     },
     {
